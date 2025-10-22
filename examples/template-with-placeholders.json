@@ -1,0 +1,87 @@
+{
+  "version": "1.0",
+  "scenes": [
+    {
+      "id": "dynamic-template",
+      "type": "//ly.img.ubq/page",
+      "name": "Dynamic Template",
+      "width": 1200,
+      "height": 630,
+      "fill": {
+        "type": "//ly.img.ubq/fill/gradient",
+        "gradient": {
+          "colors": [
+            {
+              "r": 0.2,
+              "g": 0.3,
+              "b": 0.8,
+              "stop": 0
+            },
+            {
+              "r": 0.6,
+              "g": 0.2,
+              "b": 0.9,
+              "stop": 1
+            }
+          ]
+        }
+      },
+      "children": [
+        {
+          "id": "user-name",
+          "type": "//ly.img.ubq/text",
+          "name": "User Name",
+          "text": "{{USER_NAME}}",
+          "properties": {
+            "position/x": 100,
+            "position/y": 80,
+            "position/width": 1000,
+            "position/height": 100,
+            "text/fontSize": 64,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "id": "user-photo",
+          "type": "//ly.img.ubq/graphic",
+          "name": "User Photo",
+          "properties": {
+            "position/x": 450,
+            "position/y": 220,
+            "position/width": 300,
+            "position/height": 300,
+            "fill/image/imageFileURI": "{{USER_PHOTO_URL}}"
+          }
+        },
+        {
+          "id": "message",
+          "type": "//ly.img.ubq/text",
+          "name": "Custom Message",
+          "text": "{{MESSAGE}}",
+          "properties": {
+            "position/x": 100,
+            "position/y": 540,
+            "position/width": 1000,
+            "position/height": 60,
+            "text/fontSize": 32,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,242 @@
+{
+  "version": "1.0",
+  "scenes": [
+    {
+      "id": "page-1",
+      "type": "//ly.img.ubq/page",
+      "name": "Cover Page",
+      "width": 2100,
+      "height": 2970,
+      "fill": {
+        "type": "//ly.img.ubq/fill/color",
+        "color": {
+          "r": 0.15,
+          "g": 0.15,
+          "b": 0.2
+        }
+      },
+      "children": [
+        {
+          "id": "cover-title",
+          "type": "//ly.img.ubq/text",
+          "name": "Title",
+          "text": "Annual Report 2024",
+          "properties": {
+            "position/x": 200,
+            "position/y": 1200,
+            "position/width": 1700,
+            "position/height": 200,
+            "text/fontSize": 120,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "id": "cover-subtitle",
+          "type": "//ly.img.ubq/text",
+          "name": "Subtitle",
+          "text": "Company Overview & Financial Results",
+          "properties": {
+            "position/x": 200,
+            "position/y": 1450,
+            "position/width": 1700,
+            "position/height": 100,
+            "text/fontSize": 48,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 0.8,
+              "g": 0.8,
+              "b": 0.8
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-2",
+      "type": "//ly.img.ubq/page",
+      "name": "Content Page 1",
+      "width": 2100,
+      "height": 2970,
+      "fill": {
+        "type": "//ly.img.ubq/fill/color",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        }
+      },
+      "children": [
+        {
+          "id": "page2-heading",
+          "type": "//ly.img.ubq/text",
+          "name": "Heading",
+          "text": "Executive Summary",
+          "properties": {
+            "position/x": 200,
+            "position/y": 300,
+            "position/width": 1700,
+            "position/height": 120,
+            "text/fontSize": 72,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 0.15,
+              "g": 0.15,
+              "b": 0.2
+            },
+            "text/horizontalAlignment": "Left"
+          }
+        },
+        {
+          "id": "page2-body",
+          "type": "//ly.img.ubq/text",
+          "name": "Body Text",
+          "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          "properties": {
+            "position/x": 200,
+            "position/y": 500,
+            "position/width": 1700,
+            "position/height": 1000,
+            "text/fontSize": 36,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 0.3,
+              "g": 0.3,
+              "b": 0.3
+            },
+            "text/horizontalAlignment": "Left"
+          }
+        },
+        {
+          "id": "page-number-2",
+          "type": "//ly.img.ubq/text",
+          "name": "Page Number",
+          "text": "2",
+          "properties": {
+            "position/x": 950,
+            "position/y": 2700,
+            "position/width": 200,
+            "position/height": 80,
+            "text/fontSize": 36,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-3",
+      "type": "//ly.img.ubq/page",
+      "name": "Content Page 2",
+      "width": 2100,
+      "height": 2970,
+      "fill": {
+        "type": "//ly.img.ubq/fill/color",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        }
+      },
+      "children": [
+        {
+          "id": "page3-heading",
+          "type": "//ly.img.ubq/text",
+          "name": "Heading",
+          "text": "Financial Performance",
+          "properties": {
+            "position/x": 200,
+            "position/y": 300,
+            "position/width": 1700,
+            "position/height": 120,
+            "text/fontSize": 72,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 0.15,
+              "g": 0.15,
+              "b": 0.2
+            },
+            "text/horizontalAlignment": "Left"
+          }
+        },
+        {
+          "id": "revenue-stat",
+          "type": "//ly.img.ubq/text",
+          "name": "Revenue",
+          "text": "Revenue: $10M",
+          "properties": {
+            "position/x": 200,
+            "position/y": 600,
+            "position/width": 800,
+            "position/height": 100,
+            "text/fontSize": 48,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 0.2,
+              "g": 0.6,
+              "b": 0.3
+            },
+            "text/horizontalAlignment": "Left"
+          }
+        },
+        {
+          "id": "growth-stat",
+          "type": "//ly.img.ubq/text",
+          "name": "Growth",
+          "text": "Growth: +45%",
+          "properties": {
+            "position/x": 200,
+            "position/y": 750,
+            "position/width": 800,
+            "position/height": 100,
+            "text/fontSize": 48,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 0.2,
+              "g": 0.4,
+              "b": 0.9
+            },
+            "text/horizontalAlignment": "Left"
+          }
+        },
+        {
+          "id": "page-number-3",
+          "type": "//ly.img.ubq/text",
+          "name": "Page Number",
+          "text": "3",
+          "properties": {
+            "position/x": 950,
+            "position/y": 2700,
+            "position/width": 200,
+            "position/height": 80,
+            "text/fontSize": 36,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        }
+      ]
+    }
+  ]
+}
+

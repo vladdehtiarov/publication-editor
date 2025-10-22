@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "scenes": [
+    {
+      "id": "page1",
+      "type": "//ly.img.ubq/page",
+      "name": "Page 1",
+      "width": 1920,
+      "height": 1080,
+      "fill": {
+        "type": "//ly.img.ubq/fill/color",
+        "color": {
+          "r": 0.95,
+          "g": 0.95,
+          "b": 0.95
+        }
+      },
+      "children": [
+        {
+          "id": "title",
+          "type": "//ly.img.ubq/text",
+          "name": "Title",
+          "text": "{{TITLE}}",
+          "properties": {
+            "position/x": 100,
+            "position/y": 100,
+            "position/width": 800,
+            "position/height": 120,
+            "text/fontSize": 64,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 0.2,
+              "g": 0.2,
+              "b": 0.8
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "id": "subtitle",
+          "type": "//ly.img.ubq/text",
+          "name": "Subtitle",
+          "text": "{{SUBTITLE}}",
+          "properties": {
+            "position/x": 100,
+            "position/y": 240,
+            "position/width": 800,
+            "position/height": 80,
+            "text/fontSize": 36,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 0.3,
+              "g": 0.3,
+              "b": 0.3
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "id": "image1",
+          "type": "//ly.img.ubq/graphic",
+          "name": "Main Image",
+          "properties": {
+            "position/x": 100,
+            "position/y": 360,
+            "position/width": 800,
+            "position/height": 600,
+            "fill/image/imageFileURI": "{{IMAGE_URL}}"
+          }
+        }
+      ]
+    }
+  ]
+}
+

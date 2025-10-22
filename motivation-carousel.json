@@ -1,0 +1,446 @@
+{
+  "version": "1.0",
+  "scenes": [
+    {
+      "id": "page-1",
+      "type": "//ly.img.ubq/page",
+      "name": "Start Today",
+      "width": 1080,
+      "height": 1080,
+      "fill": {
+        "color": {
+          "r": 0.95,
+          "g": 0.35,
+          "b": 0.45
+        }
+      },
+      "children": [
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "START",
+          "properties": {
+            "position/x": 540,
+            "position/y": 380,
+            "position/width": 900,
+            "position/height": 80,
+            "text/fontSize": 32,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "TODAY",
+          "properties": {
+            "position/x": 540,
+            "position/y": 480,
+            "position/width": 900,
+            "position/height": 120,
+            "text/fontSize": 32,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "Don't wait for the perfect moment.\nTake the moment and make it perfect.",
+          "properties": {
+            "position/x": 540,
+            "position/y": 650,
+            "position/width": 800,
+            "position/height": 100,
+            "text/fontSize": 18,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.9
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-2",
+      "type": "//ly.img.ubq/page",
+      "name": "Your Goals Matter",
+      "width": 1080,
+      "height": 1080,
+      "fill": {
+        "color": {
+          "r": 0.25,
+          "g": 0.55,
+          "b": 0.95
+        }
+      },
+      "children": [
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "YOUR",
+          "properties": {
+            "position/x": 540,
+            "position/y": 340,
+            "position/width": 900,
+            "position/height": 80,
+            "text/fontSize": 28,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "GOALS",
+          "properties": {
+            "position/x": 540,
+            "position/y": 420,
+            "position/width": 900,
+            "position/height": 100,
+            "text/fontSize": 32,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "MATTER",
+          "properties": {
+            "position/x": 540,
+            "position/y": 540,
+            "position/width": 900,
+            "position/height": 100,
+            "text/fontSize": 32,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "Every step forward is progress.\nKeep moving in the right direction.",
+          "properties": {
+            "position/x": 540,
+            "position/y": 680,
+            "position/width": 800,
+            "position/height": 100,
+            "text/fontSize": 18,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.9
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-3",
+      "type": "//ly.img.ubq/page",
+      "name": "Small Steps",
+      "width": 1080,
+      "height": 1080,
+      "fill": {
+        "color": {
+          "r": 0.35,
+          "g": 0.75,
+          "b": 0.65
+        }
+      },
+      "children": [
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "SMALL STEPS",
+          "properties": {
+            "position/x": 540,
+            "position/y": 380,
+            "position/width": 900,
+            "position/height": 80,
+            "text/fontSize": 30,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "LEAD TO",
+          "properties": {
+            "position/x": 540,
+            "position/y": 480,
+            "position/width": 900,
+            "position/height": 80,
+            "text/fontSize": 24,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.8
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "BIG CHANGES",
+          "properties": {
+            "position/x": 540,
+            "position/y": 560,
+            "position/width": 900,
+            "position/height": 100,
+            "text/fontSize": 32,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "Focus on progress, not perfection.\nConsistency is the key to success.",
+          "properties": {
+            "position/x": 540,
+            "position/y": 700,
+            "position/width": 800,
+            "position/height": 100,
+            "text/fontSize": 18,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.9
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-4",
+      "type": "//ly.img.ubq/page",
+      "name": "Believe",
+      "width": 1080,
+      "height": 1080,
+      "fill": {
+        "color": {
+          "r": 0.85,
+          "g": 0.45,
+          "b": 0.75
+        }
+      },
+      "children": [
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "BELIEVE",
+          "properties": {
+            "position/x": 540,
+            "position/y": 360,
+            "position/width": 900,
+            "position/height": 100,
+            "text/fontSize": 32,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "IN",
+          "properties": {
+            "position/x": 540,
+            "position/y": 480,
+            "position/width": 900,
+            "position/height": 80,
+            "text/fontSize": 24,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.8
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "YOURSELF",
+          "properties": {
+            "position/x": 540,
+            "position/y": 560,
+            "position/width": 900,
+            "position/height": 100,
+            "text/fontSize": 32,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "You are capable of amazing things.\nTrust your journey and embrace the process.",
+          "properties": {
+            "position/x": 540,
+            "position/y": 700,
+            "position/width": 800,
+            "position/height": 100,
+            "text/fontSize": 18,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.9
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        }
+      ]
+    },
+    {
+      "id": "page-5",
+      "type": "//ly.img.ubq/page",
+      "name": "Keep Going",
+      "width": 1080,
+      "height": 1080,
+      "fill": {
+        "color": {
+          "r": 0.15,
+          "g": 0.15,
+          "b": 0.25
+        }
+      },
+      "children": [
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "KEEP",
+          "properties": {
+            "position/x": 540,
+            "position/y": 380,
+            "position/width": 900,
+            "position/height": 100,
+            "text/fontSize": 32,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 0.8,
+              "b": 0.2
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "GOING!",
+          "properties": {
+            "position/x": 540,
+            "position/y": 500,
+            "position/width": 900,
+            "position/height": 120,
+            "text/fontSize": 32,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 0.8,
+              "b": 0.2
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/text",
+          "text": "Success is not final, failure is not fatal.\nIt's the courage to continue that counts.",
+          "properties": {
+            "position/x": 540,
+            "position/y": 670,
+            "position/width": 800,
+            "position/height": 100,
+            "text/fontSize": 18,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.85
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "type": "//ly.img.ubq/shape",
+          "name": "Accent Line",
+          "shape": {
+            "type": "//ly.img.ubq/shape/rect"
+          },
+          "properties": {
+            "position/x": 440,
+            "position/y": 640,
+            "position/width": 200,
+            "position/height": 4,
+            "fill/solid/color": {
+              "r": 1,
+              "g": 0.8,
+              "b": 0.2
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+

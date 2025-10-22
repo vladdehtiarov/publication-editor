@@ -1,0 +1,143 @@
+{
+  "version": "1.0",
+  "scenes": [
+    {
+      "id": "business-card-front",
+      "type": "//ly.img.ubq/page",
+      "name": "Front",
+      "width": 1050,
+      "height": 600,
+      "fill": {
+        "type": "//ly.img.ubq/fill/color",
+        "color": {
+          "r": 0.1,
+          "g": 0.1,
+          "b": 0.15
+        }
+      },
+      "children": [
+        {
+          "id": "logo-placeholder",
+          "type": "//ly.img.ubq/shape",
+          "name": "Logo Area",
+          "shape": {
+            "type": "//ly.img.ubq/shape/ellipse"
+          },
+          "properties": {
+            "position/x": 80,
+            "position/y": 80,
+            "position/width": 120,
+            "position/height": 120,
+            "fill/solid/color": {
+              "r": 0.3,
+              "g": 0.6,
+              "b": 0.9
+            }
+          }
+        },
+        {
+          "id": "name",
+          "type": "//ly.img.ubq/text",
+          "name": "Name",
+          "text": "John Smith",
+          "properties": {
+            "position/x": 230,
+            "position/y": 100,
+            "position/width": 600,
+            "position/height": 80,
+            "text/fontSize": 48,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Left"
+          }
+        },
+        {
+          "id": "title",
+          "type": "//ly.img.ubq/text",
+          "name": "Job Title",
+          "text": "Senior Developer",
+          "properties": {
+            "position/x": 80,
+            "position/y": 280,
+            "position/width": 600,
+            "position/height": 50,
+            "text/fontSize": 28,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 0.3,
+              "g": 0.6,
+              "b": 0.9
+            },
+            "text/horizontalAlignment": "Left"
+          }
+        },
+        {
+          "id": "email",
+          "type": "//ly.img.ubq/text",
+          "name": "Email",
+          "text": "john.smith@company.com",
+          "properties": {
+            "position/x": 80,
+            "position/y": 360,
+            "position/width": 600,
+            "position/height": 40,
+            "text/fontSize": 22,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 0.8,
+              "g": 0.8,
+              "b": 0.8
+            },
+            "text/horizontalAlignment": "Left"
+          }
+        },
+        {
+          "id": "phone",
+          "type": "//ly.img.ubq/text",
+          "name": "Phone",
+          "text": "+1 (555) 123-4567",
+          "properties": {
+            "position/x": 80,
+            "position/y": 420,
+            "position/width": 600,
+            "position/height": 40,
+            "text/fontSize": 22,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 0.8,
+              "g": 0.8,
+              "b": 0.8
+            },
+            "text/horizontalAlignment": "Left"
+          }
+        },
+        {
+          "id": "website",
+          "type": "//ly.img.ubq/text",
+          "name": "Website",
+          "text": "www.company.com",
+          "properties": {
+            "position/x": 80,
+            "position/y": 480,
+            "position/width": 600,
+            "position/height": 40,
+            "text/fontSize": 22,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 0.8,
+              "g": 0.8,
+              "b": 0.8
+            },
+            "text/horizontalAlignment": "Left"
+          }
+        }
+      ]
+    }
+  ]
+}
+

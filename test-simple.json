@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "scenes": [
+    {
+      "id": "test-scene",
+      "type": "//ly.img.ubq/page",
+      "name": "Test Page",
+      "width": 1080,
+      "height": 1080,
+      "fill": {
+        "type": "//ly.img.ubq/fill/color",
+        "color": {
+          "r": 0.95,
+          "g": 0.85,
+          "b": 0.75
+        }
+      },
+      "children": [
+        {
+          "id": "welcome-text",
+          "type": "//ly.img.ubq/text",
+          "name": "Welcome Text",
+          "text": "Hello World!",
+          "properties": {
+            "position/x": 540,
+            "position/y": 540,
+            "position/width": 800,
+            "position/height": 200,
+            "text/fontSize": 72,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 0.2,
+              "g": 0.2,
+              "b": 0.8
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        }
+      ]
+    }
+  ]
+}
+

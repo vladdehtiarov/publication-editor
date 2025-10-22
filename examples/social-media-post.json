@@ -1,0 +1,147 @@
+{
+  "version": "1.0",
+  "scenes": [
+    {
+      "id": "social-post-1",
+      "type": "//ly.img.ubq/page",
+      "name": "Instagram Post",
+      "width": 1080,
+      "height": 1080,
+      "fill": {
+        "type": "//ly.img.ubq/fill/color",
+        "color": {
+          "r": 0.98,
+          "g": 0.95,
+          "b": 0.92
+        }
+      },
+      "children": [
+        {
+          "id": "background-shape",
+          "type": "//ly.img.ubq/shape",
+          "name": "Background Accent",
+          "shape": {
+            "type": "//ly.img.ubq/shape/rect"
+          },
+          "properties": {
+            "position/x": 0,
+            "position/y": 0,
+            "position/width": 1080,
+            "position/height": 300,
+            "fill/solid/color": {
+              "r": 0.2,
+              "g": 0.4,
+              "b": 0.9
+            }
+          }
+        },
+        {
+          "id": "main-title",
+          "type": "//ly.img.ubq/text",
+          "name": "Main Title",
+          "text": "SUMMER SALE",
+          "properties": {
+            "position/x": 90,
+            "position/y": 80,
+            "position/width": 900,
+            "position/height": 140,
+            "text/fontSize": 96,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center",
+            "text/verticalAlignment": "Center"
+          }
+        },
+        {
+          "id": "discount-text",
+          "type": "//ly.img.ubq/text",
+          "name": "Discount",
+          "text": "50% OFF",
+          "properties": {
+            "position/x": 340,
+            "position/y": 360,
+            "position/width": 400,
+            "position/height": 120,
+            "text/fontSize": 72,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 0.95,
+              "g": 0.2,
+              "b": 0.3
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "id": "description",
+          "type": "//ly.img.ubq/text",
+          "name": "Description",
+          "text": "Limited Time Offer - Shop Now!",
+          "properties": {
+            "position/x": 140,
+            "position/y": 520,
+            "position/width": 800,
+            "position/height": 80,
+            "text/fontSize": 36,
+            "text/fontFamily": "Arial",
+            "text/color": {
+              "r": 0.2,
+              "g": 0.2,
+              "b": 0.2
+            },
+            "text/horizontalAlignment": "Center"
+          }
+        },
+        {
+          "id": "cta-button",
+          "type": "//ly.img.ubq/shape",
+          "name": "CTA Button",
+          "shape": {
+            "type": "//ly.img.ubq/shape/rect"
+          },
+          "properties": {
+            "position/x": 340,
+            "position/y": 800,
+            "position/width": 400,
+            "position/height": 120,
+            "fill/solid/color": {
+              "r": 1,
+              "g": 0.6,
+              "b": 0.1
+            },
+            "shape/rect/cornerRadius": 60
+          }
+        },
+        {
+          "id": "cta-text",
+          "type": "//ly.img.ubq/text",
+          "name": "Button Text",
+          "text": "SHOP NOW",
+          "properties": {
+            "position/x": 340,
+            "position/y": 820,
+            "position/width": 400,
+            "position/height": 80,
+            "text/fontSize": 42,
+            "text/fontFamily": "Arial",
+            "text/fontWeight": "bold",
+            "text/color": {
+              "r": 1,
+              "g": 1,
+              "b": 1
+            },
+            "text/horizontalAlignment": "Center",
+            "text/verticalAlignment": "Center"
+          }
+        }
+      ]
+    }
+  ]
+}
+
